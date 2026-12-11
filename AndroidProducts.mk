@@ -6,3 +6,8 @@
 
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/twrp_zorn.mk
+
+# Tambahkan baris di bawah ini:
+COMMON_LUNCH_CHOICES := \
+    twrp_zorn-eng \
+    twrp_zorn-userdebug
